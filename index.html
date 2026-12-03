@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Link to QR Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Link to QR</h1>
+    <p class="subtitle">Paste any URL and get an instant scannable QR code.</p>
+
+    <form id="qr-form">
+      <input
+        type="url"
+        id="url-input"
+        placeholder="https://example.com"
+        required
+      />
+      <button type="submit">Generate QR</button>
+    </form>
+
+    <p id="error-msg" class="error" hidden></p>
+
+    <div id="qr-result" class="result" hidden>
+      <div id="qrcode"></div>
+      <a id="download-btn" class="download-btn" download="qr-code.png">Download PNG</a>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
